@@ -18,7 +18,7 @@ The window manager can be controlled via the following commands:
 ### Example
 ```python
 # Moves the current client by 10 in the x and y direction
-berryc move_relative 10 10 
+berryc move_relative 10 10
 ```
 
 ### Commands
@@ -38,6 +38,8 @@ berryc move_relative 10 10
     * close the focused window and its associated application
 * `window_center`
     * center the focused window, maintains current size
+* `window_below`
+    * toggle "always below" status of the focused window
 * `switch_workspace`*`i`*
     * switch the active desktop
 * `send_to_workspace`*`i`*
