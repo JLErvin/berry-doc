@@ -46,10 +46,13 @@ yay -S berry-git
 
 ### Debian
 
-Grab `.deb` from [barnumbirr/berry-debian](https://github.com/barnumbirr/berry-debian/releases), then
+`berry` is available from the [pkg.haus](https://pkg.haus) APT archive for
+Debian stable, testing and unstable on amd64 and arm64, built from source
+at release tags. Set up the archive per the instructions on
+[pkg.haus](https://pkg.haus), then run:
 
 ```bash
-dpkg -i berry_<version>_amd64_<debian_version>.deb
+sudo apt install berry
 ```
 
 ### GNU Guix
